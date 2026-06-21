@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\fragment_cart_detail.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_cart_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "com.example.supermarketapp-mergeDebugResources-51:/layout/item_profile_select.xml",
+        "source": "com.example.supermarketapp-main-54:/layout/item_profile_select.xml"
+    },
+    {
+        "merged": "com.example.supermarketapp-mergeDebugResources-51:/layout/dialog_new_profile.xml",
+        "source": "com.example.supermarketapp-main-54:/layout/dialog_new_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "com.example.supermarketapp-mergeDebugResources-51:/layout/fragment_profile.xml",
+        "source": "com.example.supermarketapp-main-54:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\fragment_cart.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\item_product_edit.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\item_product_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\item_product_history.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\item_product_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\item_history_cart.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\item_history_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\item_cart.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\fragment_new_cart.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_new_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\fragment_history.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\item_profile_select.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\item_profile_select.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\fragment_history_detail.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_history_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\item_product_shopping.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\item_product_shopping.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\dialog_new_profile.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\dialog_new_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-mergeDebugResources-51:\\layout\\fragment_add_products.xml",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_add_products.xml"
+    }
+]

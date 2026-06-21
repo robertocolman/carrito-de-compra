@@ -1,0 +1,162 @@
+[
+    {
+        "merged": "com.example.supermarketapp-debug-52:/drawable_avatar_border_unselected.xml.flat",
+        "source": "com.example.supermarketapp-main-54:/drawable/avatar_border_unselected.xml"
+    },
+    {
+        "merged": "com.example.supermarketapp-debug-52:/layout_item_profile_select.xml.flat",
+        "source": "com.example.supermarketapp-main-54:/layout/item_profile_select.xml"
+    },
+    {
+        "merged": "com.example.supermarketapp-debug-52:/drawable_gato1.png.flat",
+        "source": "com.example.supermarketapp-main-54:/drawable/gato1.png"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_item_product_edit.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\item_product_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_item_profile_select.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\item_profile_select.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_fragment_cart_detail.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_cart_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "com.example.supermarketapp-debug-52:/drawable_gato3.png.flat",
+        "source": "com.example.supermarketapp-main-54:/drawable/gato3.png"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\drawable_circle_bg.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\drawable\\circle_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_item_product_shopping.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\item_product_shopping.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_fragment_cart.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_item_history_cart.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\item_history_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_item_product_history.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\item_product_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\drawable_ic_cart.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\drawable\\ic_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\drawable_ic_check.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\drawable_ic_close.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\drawable\\ic_close.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\drawable_ic_chevron_right.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\drawable\\ic_chevron_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_fragment_history.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\drawable_btn_check_bg.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\drawable\\btn_check_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.supermarketapp-debug-52:/layout_dialog_new_profile.xml.flat",
+        "source": "com.example.supermarketapp-main-54:/layout/dialog_new_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_item_cart.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\drawable_btn_cross_bg.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\drawable\\btn_cross_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_fragment_add_products.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_add_products.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "com.example.supermarketapp-debug-52:/drawable_avatar_border_selected.xml.flat",
+        "source": "com.example.supermarketapp-main-54:/drawable/avatar_border_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\color_bottom_nav_color.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\color\\bottom_nav_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\drawable_ic_history.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\drawable\\ic_history.xml"
+    },
+    {
+        "merged": "com.example.supermarketapp-debug-52:/layout_fragment_profile.xml.flat",
+        "source": "com.example.supermarketapp-main-54:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_fragment_history_detail.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_history_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_fragment_new_cart.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_new_cart.xml"
+    },
+    {
+        "merged": "com.example.supermarketapp-debug-52:/drawable_gato2.png.flat",
+        "source": "com.example.supermarketapp-main-54:/drawable/gato2.png"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-debug-52:\\layout_dialog_new_profile.xml.flat",
+        "source": "C:\\Users\\rober\\.gradle\\daemon\\8.11.1\\com.example.supermarketapp-main-54:\\layout\\dialog_new_profile.xml"
+    }
+]

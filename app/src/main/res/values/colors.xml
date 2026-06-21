@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Blue palette -->
+    <color name="blue_primary">#1565C0</color>
+    <color name="blue_primary_dark">#0D47A1</color>
+    <color name="blue_primary_light">#1976D2</color>
+    <color name="blue_accent">#2196F3</color>
+    <color name="blue_light">#BBDEFB</color>
+
+    <!-- Background grays -->
+    <color name="bg_main">#F0F2F5</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_surface">#FAFAFA</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#5C6BC0</color>
+    <color name="text_hint">#9E9E9E</color>
+
+    <!-- Status colors -->
+    <color name="green_check">#2E7D32</color>
+    <color name="red_cross">#C62828</color>
+    <color name="orange_pending">#E65100</color>
+
+    <!-- Supermarket chips -->
+    <color name="chip_bg">#E3F2FD</color>
+    <color name="chip_stroke">#1565C0</color>
+
+    <!-- Misc -->
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="shadow">#22000000</color>
+</resources>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tu nombre"
+        app:boxStrokeColor="@color/blue_primary"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etProfileName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPersonName|textCapWords"
+            android:maxLines="1"
+            android:imeOptions="actionDone" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Elegí tu avatar:"
+        android:textColor="#1A1A2E"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="12dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <!-- Gato 1 -->
+        <LinearLayout
+            android:id="@+id/layoutAvatar1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="6dp"
+            android:layout_marginEnd="8dp">
+
+            <ImageView
+                android:id="@+id/imgAvatar1"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/gato1"
+                android:scaleType="centerCrop"
+                android:background="@drawable/avatar_border_unselected"
+                android:padding="3dp" />
+        </LinearLayout>
+
+        <!-- Gato 2 -->
+        <LinearLayout
+            android:id="@+id/layoutAvatar2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="6dp"
+            android:layout_marginEnd="8dp">
+
+            <ImageView
+                android:id="@+id/imgAvatar2"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/gato2"
+                android:scaleType="centerCrop"
+                android:background="@drawable/avatar_border_unselected"
+                android:padding="3dp" />
+        </LinearLayout>
+
+        <!-- Gato 3 -->
+        <LinearLayout
+            android:id="@+id/layoutAvatar3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="6dp">
+
+            <ImageView
+                android:id="@+id/imgAvatar3"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/gato3"
+                android:scaleType="centerCrop"
+                android:background="@drawable/avatar_border_unselected"
+                android:padding="3dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

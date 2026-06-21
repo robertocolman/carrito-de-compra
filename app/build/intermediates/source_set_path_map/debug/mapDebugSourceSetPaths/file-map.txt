@@ -1,0 +1,55 @@
+com.example.supermarketapp-jetified-lifecycle-livedata-core-ktx-2.8.3-0 C:\Users\rober\.gradle\caches\8.11.1\transforms\016b2fd661760e2698fe1ceb029c7e43\transformed\jetified-lifecycle-livedata-core-ktx-2.8.3\res
+com.example.supermarketapp-jetified-viewpager2-1.0.0-1 C:\Users\rober\.gradle\caches\8.11.1\transforms\0335f38b2f23ec39263580780c29a1b8\transformed\jetified-viewpager2-1.0.0\res
+com.example.supermarketapp-jetified-lifecycle-viewmodel-ktx-2.8.3-2 C:\Users\rober\.gradle\caches\8.11.1\transforms\076be03e54e29f2274c0401cbac5b0f8\transformed\jetified-lifecycle-viewmodel-ktx-2.8.3\res
+com.example.supermarketapp-room-runtime-2.6.1-3 C:\Users\rober\.gradle\caches\8.11.1\transforms\0a63f0782e5aa127b2a91e20721a06c7\transformed\room-runtime-2.6.1\res
+com.example.supermarketapp-jetified-profileinstaller-1.3.1-4 C:\Users\rober\.gradle\caches\8.11.1\transforms\0d97f45a0980e6bbc0842600dd63c79b\transformed\jetified-profileinstaller-1.3.1\res
+com.example.supermarketapp-appcompat-1.7.0-5 C:\Users\rober\.gradle\caches\8.11.1\transforms\146ae2c57ce9571e517781b1a98b8a9a\transformed\appcompat-1.7.0\res
+com.example.supermarketapp-drawerlayout-1.1.1-6 C:\Users\rober\.gradle\caches\8.11.1\transforms\1535d8e2c263a832da37682de7b42469\transformed\drawerlayout-1.1.1\res
+com.example.supermarketapp-core-runtime-2.2.0-7 C:\Users\rober\.gradle\caches\8.11.1\transforms\1b5d3b5047481fdc2b46ced2c5f334b6\transformed\core-runtime-2.2.0\res
+com.example.supermarketapp-jetified-startup-runtime-1.1.1-8 C:\Users\rober\.gradle\caches\8.11.1\transforms\20a3598e2a678360d0f179b57b4ca429\transformed\jetified-startup-runtime-1.1.1\res
+com.example.supermarketapp-jetified-fragment-ktx-1.8.1-9 C:\Users\rober\.gradle\caches\8.11.1\transforms\27692093ad07a67d010358b972dbd490\transformed\jetified-fragment-ktx-1.8.1\res
+com.example.supermarketapp-core-1.13.1-10 C:\Users\rober\.gradle\caches\8.11.1\transforms\2cb22ed9c90b0d5fb1b777b5ca9f4fa8\transformed\core-1.13.1\res
+com.example.supermarketapp-navigation-ui-2.7.7-11 C:\Users\rober\.gradle\caches\8.11.1\transforms\3466c8314b010510cbb8684fa8ff8452\transformed\navigation-ui-2.7.7\res
+com.example.supermarketapp-coordinatorlayout-1.1.0-12 C:\Users\rober\.gradle\caches\8.11.1\transforms\3706b088324098a9cdb9897895b70079\transformed\coordinatorlayout-1.1.0\res
+com.example.supermarketapp-navigation-runtime-2.7.7-13 C:\Users\rober\.gradle\caches\8.11.1\transforms\46e450ffd7be79b344c5dbb2a70f191e\transformed\navigation-runtime-2.7.7\res
+com.example.supermarketapp-material-1.12.0-14 C:\Users\rober\.gradle\caches\8.11.1\transforms\47330b2aa012ce92d9a3a6982b6da5a5\transformed\material-1.12.0\res
+com.example.supermarketapp-navigation-fragment-2.7.7-15 C:\Users\rober\.gradle\caches\8.11.1\transforms\498b5d12ab903dc4b8df4bcdcdd26c7c\transformed\navigation-fragment-2.7.7\res
+com.example.supermarketapp-slidingpanelayout-1.2.0-16 C:\Users\rober\.gradle\caches\8.11.1\transforms\53278d0814749cba64494ded06ffafdc\transformed\slidingpanelayout-1.2.0\res
+com.example.supermarketapp-jetified-activity-ktx-1.8.1-17 C:\Users\rober\.gradle\caches\8.11.1\transforms\565d5df5ac2d0e09eec5ed80953ad85a\transformed\jetified-activity-ktx-1.8.1\res
+com.example.supermarketapp-jetified-room-ktx-2.6.1-18 C:\Users\rober\.gradle\caches\8.11.1\transforms\578f7cbe117e3f63ca6af914115e8065\transformed\jetified-room-ktx-2.6.1\res
+com.example.supermarketapp-jetified-lifecycle-runtime-ktx-release-19 C:\Users\rober\.gradle\caches\8.11.1\transforms\67f320a70dbad0de41e5142c4ab3ebb3\transformed\jetified-lifecycle-runtime-ktx-release\res
+com.example.supermarketapp-navigation-common-2.7.7-20 C:\Users\rober\.gradle\caches\8.11.1\transforms\681afd2ee9716cd17ab40f0e5d7cfb0c\transformed\navigation-common-2.7.7\res
+com.example.supermarketapp-jetified-lifecycle-runtime-release-21 C:\Users\rober\.gradle\caches\8.11.1\transforms\6d98976e61ea5be165619d09ee48cc69\transformed\jetified-lifecycle-runtime-release\res
+com.example.supermarketapp-jetified-emoji2-views-helper-1.3.0-22 C:\Users\rober\.gradle\caches\8.11.1\transforms\72ffca4302affbf284991109205c8ed3\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.example.supermarketapp-navigation-fragment-ktx-2.7.7-23 C:\Users\rober\.gradle\caches\8.11.1\transforms\7476f38dba564dc805045e21c9600304\transformed\navigation-fragment-ktx-2.7.7\res
+com.example.supermarketapp-transition-1.5.0-24 C:\Users\rober\.gradle\caches\8.11.1\transforms\7513bc4a5e01e39d29374b7e1b391b5c\transformed\transition-1.5.0\res
+com.example.supermarketapp-fragment-1.8.1-25 C:\Users\rober\.gradle\caches\8.11.1\transforms\7584158c28945cdbeb627fbb8403fa79\transformed\fragment-1.8.1\res
+com.example.supermarketapp-jetified-lifecycle-process-2.8.3-26 C:\Users\rober\.gradle\caches\8.11.1\transforms\83dd6a2276b4067ecf9942c022abf3dc\transformed\jetified-lifecycle-process-2.8.3\res
+com.example.supermarketapp-jetified-window-1.0.0-27 C:\Users\rober\.gradle\caches\8.11.1\transforms\84a2f09c55c42bf656c278a9b3019c00\transformed\jetified-window-1.0.0\res
+com.example.supermarketapp-jetified-lifecycle-livedata-ktx-2.8.3-28 C:\Users\rober\.gradle\caches\8.11.1\transforms\8904a2e2f378c1e79b63acca92973e57\transformed\jetified-lifecycle-livedata-ktx-2.8.3\res
+com.example.supermarketapp-jetified-lifecycle-viewmodel-release-29 C:\Users\rober\.gradle\caches\8.11.1\transforms\8d1066b49cadd9e33744e5240d619b88\transformed\jetified-lifecycle-viewmodel-release\res
+com.example.supermarketapp-jetified-activity-1.8.1-30 C:\Users\rober\.gradle\caches\8.11.1\transforms\9825509980ef35bdab3def08efcc2781\transformed\jetified-activity-1.8.1\res
+com.example.supermarketapp-lifecycle-livedata-2.8.3-31 C:\Users\rober\.gradle\caches\8.11.1\transforms\a34c3f512db494f4995428151ff45a33\transformed\lifecycle-livedata-2.8.3\res
+com.example.supermarketapp-navigation-common-ktx-2.7.7-32 C:\Users\rober\.gradle\caches\8.11.1\transforms\a66809133e6bc99a70e65f4e0fb250d0\transformed\navigation-common-ktx-2.7.7\res
+com.example.supermarketapp-jetified-lifecycle-viewmodel-savedstate-2.8.3-33 C:\Users\rober\.gradle\caches\8.11.1\transforms\aaecda6127e9862d813eb93780d9170a\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.3\res
+com.example.supermarketapp-jetified-appcompat-resources-1.7.0-34 C:\Users\rober\.gradle\caches\8.11.1\transforms\b8442e8071940f53190feb550d5fb8b4\transformed\jetified-appcompat-resources-1.7.0\res
+com.example.supermarketapp-sqlite-2.4.0-35 C:\Users\rober\.gradle\caches\8.11.1\transforms\bee672593169d481901ed0117904139c\transformed\sqlite-2.4.0\res
+com.example.supermarketapp-jetified-annotation-experimental-1.4.0-36 C:\Users\rober\.gradle\caches\8.11.1\transforms\c5ec519648404cef1eca95850f5b0765\transformed\jetified-annotation-experimental-1.4.0\res
+com.example.supermarketapp-jetified-core-ktx-1.13.1-37 C:\Users\rober\.gradle\caches\8.11.1\transforms\c89721dd3c4b499a31e66c8374f377a2\transformed\jetified-core-ktx-1.13.1\res
+com.example.supermarketapp-sqlite-framework-2.4.0-38 C:\Users\rober\.gradle\caches\8.11.1\transforms\c92447cf63d0e2d2015abd64d3c1f851\transformed\sqlite-framework-2.4.0\res
+com.example.supermarketapp-cardview-1.0.0-39 C:\Users\rober\.gradle\caches\8.11.1\transforms\d101e7cb74516994aec01ef92e06a2ea\transformed\cardview-1.0.0\res
+com.example.supermarketapp-jetified-savedstate-ktx-1.2.1-40 C:\Users\rober\.gradle\caches\8.11.1\transforms\d1957f4a7133e9e94699b061dcf7789c\transformed\jetified-savedstate-ktx-1.2.1\res
+com.example.supermarketapp-recyclerview-1.1.0-41 C:\Users\rober\.gradle\caches\8.11.1\transforms\d3d637093c612b2c2631fcd3c97bd7e3\transformed\recyclerview-1.1.0\res
+com.example.supermarketapp-constraintlayout-2.1.4-42 C:\Users\rober\.gradle\caches\8.11.1\transforms\d9711cddd193e551c9822f27c359638f\transformed\constraintlayout-2.1.4\res
+com.example.supermarketapp-jetified-savedstate-1.2.1-43 C:\Users\rober\.gradle\caches\8.11.1\transforms\da1ee5f9b1178603b2b737ee16cc59bb\transformed\jetified-savedstate-1.2.1\res
+com.example.supermarketapp-navigation-ui-ktx-2.7.7-44 C:\Users\rober\.gradle\caches\8.11.1\transforms\eefdf2d2db729a043bfe197969f14f83\transformed\navigation-ui-ktx-2.7.7\res
+com.example.supermarketapp-lifecycle-livedata-core-2.8.3-45 C:\Users\rober\.gradle\caches\8.11.1\transforms\ef2605f8093ce25ddcad2436df4ca39f\transformed\lifecycle-livedata-core-2.8.3\res
+com.example.supermarketapp-navigation-runtime-ktx-2.7.7-46 C:\Users\rober\.gradle\caches\8.11.1\transforms\fa36ed0e3b4cb4cad90f6decf69d808f\transformed\navigation-runtime-ktx-2.7.7\res
+com.example.supermarketapp-jetified-emoji2-1.3.0-47 C:\Users\rober\.gradle\caches\8.11.1\transforms\ffb942140fa3411dbe29e74265adddb5\transformed\jetified-emoji2-1.3.0\res
+com.example.supermarketapp-pngs-48 D:\aplicacion\SupermarketApp\SupermarketApp (2)\SupermarketApp\app\build\generated\res\pngs\debug
+com.example.supermarketapp-resValues-49 D:\aplicacion\SupermarketApp\SupermarketApp (2)\SupermarketApp\app\build\generated\res\resValues\debug
+com.example.supermarketapp-packageDebugResources-50 D:\aplicacion\SupermarketApp\SupermarketApp (2)\SupermarketApp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.supermarketapp-packageDebugResources-51 D:\aplicacion\SupermarketApp\SupermarketApp (2)\SupermarketApp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.supermarketapp-debug-52 D:\aplicacion\SupermarketApp\SupermarketApp (2)\SupermarketApp\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.supermarketapp-debug-53 D:\aplicacion\SupermarketApp\SupermarketApp (2)\SupermarketApp\app\src\debug\res
+com.example.supermarketapp-main-54 D:\aplicacion\SupermarketApp\SupermarketApp (2)\SupermarketApp\app\src\main\res
